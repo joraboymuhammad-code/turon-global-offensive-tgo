@@ -1,0 +1,86 @@
+{
+  "ruined_building": {
+    "path": "assets/models/ruined_building.glb",
+    "name": "ruined house low poly",
+    "author": "ribot02",
+    "uid": "9fdc8d1f23a249768c377db0dfcaf42c",
+    "bytes": 1559384
+  },
+  "rifle_ak": {
+    "path": "assets/models/rifle_ak.glb",
+    "name": "Low-Poly AKM",
+    "author": "TastyTony",
+    "uid": "849b7cdf8622487485febc40db89e734",
+    "bytes": 959936
+  },
+  "rifle_m4": {
+    "path": "assets/models/rifle_m4.glb",
+    "name": "Gun M4A1",
+    "author": "Ivan008",
+    "uid": "d41a80aa5bc14742be249d2e8e7369b9",
+    "bytes": 1329976
+  },
+  "sniper": {
+    "path": "assets/models/sniper.glb",
+    "name": "HK G28 Sniper Rifle",
+    "author": "trolosqlfod",
+    "uid": "997840668e1e4c1384c7220563323085",
+    "bytes": 5346660
+  },
+  "smg": {
+    "path": "assets/models/smg.glb",
+    "name": "Low-Poly AAC Honey Badger",
+    "author": "TastyTony",
+    "uid": "cb2f959d048944c7bc5bde2f2be8bae4",
+    "bytes": 1980176
+  },
+  "shotgun": {
+    "path": "assets/models/shotgun.glb",
+    "name": "Low-Poly Remington 870",
+    "author": "TastyTony",
+    "uid": "8766498ce778479aa03c3b6078937510",
+    "bytes": 94500
+  },
+  "pistol": {
+    "path": "assets/models/pistol.glb",
+    "name": "Mark 23  Animated (Free)",
+    "author": "BarcodeGames",
+    "uid": "7abebe340aca4f46b36368417b3ca920",
+    "bytes": 2293808
+  },
+  "flamethrower": {
+    "path": "assets/models/flamethrower.glb",
+    "name": "Flamethrower",
+    "author": "Willy Decarpentrie",
+    "uid": "5054829f46a14bf28f70f27424327c71",
+    "bytes": 3358364
+  },
+  "knife": {
+    "path": "assets/models/knife.glb",
+    "name": "Low Poly Knife Collection",
+    "author": "BUttERflY_Bee",
+    "uid": "000c0c7c9ee740a28469e3c393ae133d",
+    "bytes": 2544768
+  },
+  "soldier_ist": {
+    "path": "assets/models/soldier_ist.glb",
+    "name": "Army Character 1",
+    "author": "Muhamad Mirza Arrafi",
+    "uid": "88220551ef284e69a96327a11c29502c",
+    "bytes": 1738416
+  },
+  "soldier_prz": {
+    "path": "assets/models/soldier_prz.glb",
+    "name": "PS1/Low Poly Night Vision Special Forces Soldier",
+    "author": "Jellypack",
+    "uid": "afb42573fa5f4fd2af09c9929d9ccd93",
+    "bytes": 325808
+  },
+  "warhead_kallak": {
+    "path": "assets/models/warhead_kallak.glb",
+    "name": "Missile fp-5 flamingo 3d model",
+    "author": "rombic992",
+    "uid": "d638fc564342416baa4480ed1900d407",
+    "bytes": 1973200
+  }
+}
